@@ -1,0 +1,2333 @@
+{
+  "complete": true,
+  "task_count": 20,
+  "case_count": 4,
+  "off_motion_identical_maps": 5,
+  "dropout_blocked_copies": 815,
+  "coverage_successes": 5,
+  "trace_bytes": 1037541,
+  "timing_comparable": true,
+  "active_events": 40603,
+  "pinned_inputs_verified": 144,
+  "fault_replay_backend": "cpu",
+  "cases": [
+    {
+      "case_id": "nf-off-normal",
+      "wall_seconds": 408.46009635925293,
+      "foreign_gpu_pids": [],
+      "telemetry_failures": 0,
+      "memory": {
+        "pid": 1303264,
+        "host_peak_rss_bytes": 2130505728,
+        "jax_device_memory": {
+          "num_allocs": 2209,
+          "bytes_in_use": 0,
+          "peak_bytes_in_use": 8924364544,
+          "largest_alloc_size": 7675656960,
+          "bytes_limit": 63696912384,
+          "bytes_reserved": 0,
+          "peak_bytes_reserved": 0,
+          "largest_free_block_bytes": 0,
+          "pool_bytes": 10752098304,
+          "peak_pool_bytes": 10752098304
+        }
+      },
+      "batches": [
+        {
+          "phase": "execute_batch",
+          "seconds": 268.8084780590143,
+          "batch_size": 4,
+          "result_ids": [
+            "1d0f6687efe2eac9f83b9d06e3a3952ef6e849f8581cd54761a706ed12595d56",
+            "8a67b8a9392028f838808dcafdf58686d4709e62657ab034884260e3c22da30f",
+            "a13954b458bd605a5333b980405b292dfe9055795e09f4bda3640d349703b0a4",
+            "b4e5ba99749482e0918139be773aeeb6b0399adb308f1e62eeb4064879392307"
+          ],
+          "graph_terminal": [
+            {
+              "result_id": "1d0f6687efe2eac9f83b9d06e3a3952ef6e849f8581cd54761a706ed12595d56",
+              "event_final": 1985,
+              "local_nodes": [
+                196,
+                186,
+                163,
+                183
+              ],
+              "global_nodes": [
+                141,
+                139,
+                126,
+                139
+              ],
+              "history_counts": [
+                498,
+                497,
+                497,
+                497
+              ],
+              "max_outgoing_degrees": [
+                30,
+                30,
+                30,
+                30
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "result_id": "8a67b8a9392028f838808dcafdf58686d4709e62657ab034884260e3c22da30f",
+              "event_final": 2048,
+              "local_nodes": [
+                189,
+                185,
+                189,
+                191
+              ],
+              "global_nodes": [
+                163,
+                159,
+                163,
+                165
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                30,
+                30,
+                30,
+                30
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "result_id": "a13954b458bd605a5333b980405b292dfe9055795e09f4bda3640d349703b0a4",
+              "event_final": 2048,
+              "local_nodes": [
+                543,
+                543,
+                543,
+                543
+              ],
+              "global_nodes": [
+                502,
+                502,
+                502,
+                502
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                23,
+                23,
+                23,
+                23
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "result_id": "b4e5ba99749482e0918139be773aeeb6b0399adb308f1e62eeb4064879392307",
+              "event_final": 2048,
+              "local_nodes": [
+                497,
+                498,
+                497,
+                497
+              ],
+              "global_nodes": [
+                493,
+                495,
+                493,
+                493
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                30,
+                30,
+                30,
+                30
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            }
+          ],
+          "graph_diagnostics_seconds": 0.16789730684831738
+        },
+        {
+          "phase": "execute_batch",
+          "seconds": 133.89665177790448,
+          "batch_size": 1,
+          "result_ids": [
+            "9e1a7db660340cff8c6fccb6f9a484ec5ecf2e5d69135d5b37ba9b4536736383"
+          ],
+          "graph_terminal": [
+            {
+              "result_id": "9e1a7db660340cff8c6fccb6f9a484ec5ecf2e5d69135d5b37ba9b4536736383",
+              "event_final": 2048,
+              "local_nodes": [
+                360,
+                360,
+                356,
+                359
+              ],
+              "global_nodes": [
+                336,
+                336,
+                334,
+                335
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                29,
+                29,
+                29,
+                29
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            }
+          ],
+          "graph_diagnostics_seconds": 0.0020008638966828585
+        }
+      ]
+    },
+    {
+      "case_id": "nf-off-dropout",
+      "wall_seconds": 410.5205237865448,
+      "foreign_gpu_pids": [],
+      "telemetry_failures": 0,
+      "memory": {
+        "pid": 1303953,
+        "host_peak_rss_bytes": 2165665792,
+        "jax_device_memory": {
+          "num_allocs": 2209,
+          "bytes_in_use": 0,
+          "peak_bytes_in_use": 8924364288,
+          "largest_alloc_size": 7675656704,
+          "bytes_limit": 63696912384,
+          "bytes_reserved": 0,
+          "peak_bytes_reserved": 0,
+          "largest_free_block_bytes": 0,
+          "pool_bytes": 10752098304,
+          "peak_pool_bytes": 10752098304
+        }
+      },
+      "batches": [
+        {
+          "phase": "execute_batch",
+          "seconds": 270.35781943402253,
+          "batch_size": 4,
+          "result_ids": [
+            "101dd12c341755902583be20d60b50ac56854b59ed7d4e061a7146ec16ba9acf",
+            "818e447db868094ec7d92c4ef5792bb96ba1c064d85492abf90465a69ef5f153",
+            "ab6bec5317ca69f8df0d91490e7155239bb442904e61c85390c8497cf27c0e45",
+            "f1ade978a63da345972d3e2aca0ba70b6c64ab71b62a3e106c10bfed6a0204db"
+          ],
+          "graph_terminal": [
+            {
+              "result_id": "101dd12c341755902583be20d60b50ac56854b59ed7d4e061a7146ec16ba9acf",
+              "event_final": 1985,
+              "local_nodes": [
+                196,
+                186,
+                163,
+                183
+              ],
+              "global_nodes": [
+                141,
+                139,
+                126,
+                139
+              ],
+              "history_counts": [
+                498,
+                497,
+                497,
+                497
+              ],
+              "max_outgoing_degrees": [
+                30,
+                30,
+                30,
+                30
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "result_id": "818e447db868094ec7d92c4ef5792bb96ba1c064d85492abf90465a69ef5f153",
+              "event_final": 2048,
+              "local_nodes": [
+                189,
+                185,
+                189,
+                191
+              ],
+              "global_nodes": [
+                163,
+                159,
+                163,
+                165
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                30,
+                30,
+                30,
+                30
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "result_id": "ab6bec5317ca69f8df0d91490e7155239bb442904e61c85390c8497cf27c0e45",
+              "event_final": 2048,
+              "local_nodes": [
+                543,
+                543,
+                543,
+                543
+              ],
+              "global_nodes": [
+                502,
+                502,
+                502,
+                502
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                23,
+                23,
+                23,
+                23
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "result_id": "f1ade978a63da345972d3e2aca0ba70b6c64ab71b62a3e106c10bfed6a0204db",
+              "event_final": 2048,
+              "local_nodes": [
+                497,
+                498,
+                497,
+                497
+              ],
+              "global_nodes": [
+                493,
+                495,
+                493,
+                493
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                30,
+                30,
+                30,
+                30
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            }
+          ],
+          "graph_diagnostics_seconds": 0.1763982770498842
+        },
+        {
+          "phase": "execute_batch",
+          "seconds": 134.34941476397216,
+          "batch_size": 1,
+          "result_ids": [
+            "8529dbe608dab9833370d06597b2a1167eb787bf879536de23d38c0e7c9b05d1"
+          ],
+          "graph_terminal": [
+            {
+              "result_id": "8529dbe608dab9833370d06597b2a1167eb787bf879536de23d38c0e7c9b05d1",
+              "event_final": 2048,
+              "local_nodes": [
+                360,
+                360,
+                356,
+                359
+              ],
+              "global_nodes": [
+                336,
+                336,
+                334,
+                335
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                29,
+                29,
+                29,
+                29
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            }
+          ],
+          "graph_diagnostics_seconds": 0.0020204070024192333
+        }
+      ]
+    },
+    {
+      "case_id": "nf-off-burst",
+      "wall_seconds": 408.4678087234497,
+      "foreign_gpu_pids": [],
+      "telemetry_failures": 0,
+      "memory": {
+        "pid": 1304353,
+        "host_peak_rss_bytes": 2136354816,
+        "jax_device_memory": {
+          "num_allocs": 2259,
+          "bytes_in_use": 0,
+          "peak_bytes_in_use": 8924364544,
+          "largest_alloc_size": 7675656960,
+          "bytes_limit": 63696912384,
+          "bytes_reserved": 0,
+          "peak_bytes_reserved": 0,
+          "largest_free_block_bytes": 0,
+          "pool_bytes": 10752098304,
+          "peak_pool_bytes": 10752098304
+        }
+      },
+      "batches": [
+        {
+          "phase": "execute_batch",
+          "seconds": 269.20434092590585,
+          "batch_size": 4,
+          "result_ids": [
+            "d71e845ca42c797332f6dc972bb1612872bdc99c689f2a6860175350f488dd43",
+            "4f115883142a8e640d2d22e262f2a00e172b062e96054e4e9db1bf52efbe6e8f",
+            "14b64453e1e68e9f568af8bc4385dfb37c29a90c4e1d0c248a16e2441b208414",
+            "e1947129d105a11ec28a54bc3fc97869a9376a7c846e49dccfeebeaa73bd77a8"
+          ],
+          "graph_terminal": [
+            {
+              "result_id": "d71e845ca42c797332f6dc972bb1612872bdc99c689f2a6860175350f488dd43",
+              "event_final": 1985,
+              "local_nodes": [
+                196,
+                186,
+                163,
+                183
+              ],
+              "global_nodes": [
+                141,
+                139,
+                126,
+                139
+              ],
+              "history_counts": [
+                498,
+                497,
+                497,
+                497
+              ],
+              "max_outgoing_degrees": [
+                30,
+                30,
+                30,
+                30
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "result_id": "4f115883142a8e640d2d22e262f2a00e172b062e96054e4e9db1bf52efbe6e8f",
+              "event_final": 2048,
+              "local_nodes": [
+                189,
+                185,
+                189,
+                191
+              ],
+              "global_nodes": [
+                163,
+                159,
+                163,
+                165
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                30,
+                30,
+                30,
+                30
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "result_id": "14b64453e1e68e9f568af8bc4385dfb37c29a90c4e1d0c248a16e2441b208414",
+              "event_final": 2048,
+              "local_nodes": [
+                543,
+                543,
+                543,
+                543
+              ],
+              "global_nodes": [
+                502,
+                502,
+                502,
+                502
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                23,
+                23,
+                23,
+                23
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "result_id": "e1947129d105a11ec28a54bc3fc97869a9376a7c846e49dccfeebeaa73bd77a8",
+              "event_final": 2048,
+              "local_nodes": [
+                497,
+                498,
+                497,
+                497
+              ],
+              "global_nodes": [
+                493,
+                495,
+                493,
+                493
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                30,
+                30,
+                30,
+                30
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            }
+          ],
+          "graph_diagnostics_seconds": 0.16934544406831264
+        },
+        {
+          "phase": "execute_batch",
+          "seconds": 133.9055415110197,
+          "batch_size": 1,
+          "result_ids": [
+            "2757f3ab9b34cd62596978e8d910cfd832f2c7f11b634c441f3ce31175cba180"
+          ],
+          "graph_terminal": [
+            {
+              "result_id": "2757f3ab9b34cd62596978e8d910cfd832f2c7f11b634c441f3ce31175cba180",
+              "event_final": 2048,
+              "local_nodes": [
+                360,
+                360,
+                356,
+                359
+              ],
+              "global_nodes": [
+                336,
+                336,
+                334,
+                335
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                29,
+                29,
+                29,
+                29
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            }
+          ],
+          "graph_diagnostics_seconds": 0.002025407971814275
+        }
+      ]
+    },
+    {
+      "case_id": "nf-mixed-dropout",
+      "wall_seconds": 643.0843312740326,
+      "foreign_gpu_pids": [],
+      "telemetry_failures": 0,
+      "memory": {
+        "pid": 1304799,
+        "host_peak_rss_bytes": 2197905408,
+        "jax_device_memory": {
+          "num_allocs": 2209,
+          "bytes_in_use": 0,
+          "peak_bytes_in_use": 8924364544,
+          "largest_alloc_size": 7675656960,
+          "bytes_limit": 63696912384,
+          "bytes_reserved": 0,
+          "peak_bytes_reserved": 0,
+          "largest_free_block_bytes": 0,
+          "pool_bytes": 10752098304,
+          "peak_pool_bytes": 10752098304
+        }
+      },
+      "batches": [
+        {
+          "phase": "execute_batch",
+          "seconds": 452.9886461959686,
+          "batch_size": 4,
+          "result_ids": [
+            "9c9c1893a91d1d0f7ef1f1d70a41bad65191ed589f2fea2685acdc54aa62d15c",
+            "2eeaac3084fa28634d524d0eaa7a87df47bb4976b6f86db28577d595f76aab54",
+            "505e1ec4b9dc93e3c47317ab6a0cbf8bbb3e0da647ec1bbc78829660cc79aedb",
+            "afb4b9fd711b5730709c229c9987bf5dbff70ae130fb5396df2b5bcc542ca00a"
+          ],
+          "graph_terminal": [
+            {
+              "result_id": "9c9c1893a91d1d0f7ef1f1d70a41bad65191ed589f2fea2685acdc54aa62d15c",
+              "event_final": 1989,
+              "local_nodes": [
+                222,
+                185,
+                196,
+                201
+              ],
+              "global_nodes": [
+                166,
+                136,
+                144,
+                149
+              ],
+              "history_counts": [
+                499,
+                498,
+                498,
+                498
+              ],
+              "max_outgoing_degrees": [
+                30,
+                30,
+                30,
+                30
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "result_id": "2eeaac3084fa28634d524d0eaa7a87df47bb4976b6f86db28577d595f76aab54",
+              "event_final": 1939,
+              "local_nodes": [
+                120,
+                273,
+                256,
+                133
+              ],
+              "global_nodes": [
+                80,
+                212,
+                218,
+                92
+              ],
+              "history_counts": [
+                486,
+                486,
+                486,
+                485
+              ],
+              "max_outgoing_degrees": [
+                30,
+                30,
+                30,
+                30
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "result_id": "505e1ec4b9dc93e3c47317ab6a0cbf8bbb3e0da647ec1bbc78829660cc79aedb",
+              "event_final": 2048,
+              "local_nodes": [
+                579,
+                579,
+                580,
+                548
+              ],
+              "global_nodes": [
+                540,
+                540,
+                541,
+                501
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                25,
+                25,
+                24,
+                26
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "result_id": "afb4b9fd711b5730709c229c9987bf5dbff70ae130fb5396df2b5bcc542ca00a",
+              "event_final": 2048,
+              "local_nodes": [
+                497,
+                499,
+                499,
+                2
+              ],
+              "global_nodes": [
+                493,
+                493,
+                493,
+                1
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                30,
+                30,
+                30,
+                2
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            }
+          ],
+          "graph_diagnostics_seconds": 0.17234788998030126
+        },
+        {
+          "phase": "execute_batch",
+          "seconds": 184.47530404198915,
+          "batch_size": 1,
+          "result_ids": [
+            "b0fcab23c93c001954e451e354dc99df8f1909b65a63105c253aeacf946162d4"
+          ],
+          "graph_terminal": [
+            {
+              "result_id": "b0fcab23c93c001954e451e354dc99df8f1909b65a63105c253aeacf946162d4",
+              "event_final": 2048,
+              "local_nodes": [
+                374,
+                381,
+                379,
+                377
+              ],
+              "global_nodes": [
+                341,
+                345,
+                340,
+                341
+              ],
+              "history_counts": [
+                513,
+                513,
+                513,
+                513
+              ],
+              "max_outgoing_degrees": [
+                28,
+                29,
+                28,
+                29
+              ],
+              "overflow": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "path_failed": [
+                false,
+                false,
+                false,
+                false
+              ]
+            }
+          ],
+          "graph_diagnostics_seconds": 0.0020688960794359446
+        }
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "result_id": "1d0f6687efe2eac9f83b9d06e3a3952ef6e849f8581cd54761a706ed12595d56",
+      "method_id": "nf_off",
+      "family": "easy",
+      "fault_mode": 0,
+      "outcome": "success",
+      "active_events": 1985,
+      "metrics": {
+        "auc": 0.5453948443428089,
+        "final_coverage": 0.9972500205039978,
+        "observed_rounds": 497,
+        "outcome": "success",
+        "success": true,
+        "success_event_offset": 0,
+        "success_round": 497,
+        "timeout": false
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "1d0f6687efe2eac9f83b9d06e3a3952ef6e849f8581cd54761a706ed12595d56",
+        "event_final": 1985,
+        "local_nodes": [
+          196,
+          186,
+          163,
+          183
+        ],
+        "global_nodes": [
+          141,
+          139,
+          126,
+          139
+        ],
+        "history_counts": [
+          498,
+          497,
+          497,
+          497
+        ],
+        "max_outgoing_degrees": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "c43d116048b926a33c1afbac8bc2b6482dba7b5b49bf9b43ca3ca976699e5611",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "8a67b8a9392028f838808dcafdf58686d4709e62657ab034884260e3c22da30f",
+      "method_id": "nf_off",
+      "family": "difficult",
+      "fault_mode": 0,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.5308402037844644,
+        "final_coverage": 0.9834141135215759,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "8a67b8a9392028f838808dcafdf58686d4709e62657ab034884260e3c22da30f",
+        "event_final": 2048,
+        "local_nodes": [
+          189,
+          185,
+          189,
+          191
+        ],
+        "global_nodes": [
+          163,
+          159,
+          163,
+          165
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "e39ba59326b00be73c4137d1fed9d037741d9092c58ca49c183a032c8040c61a",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "a13954b458bd605a5333b980405b292dfe9055795e09f4bda3640d349703b0a4",
+      "method_id": "nf_off",
+      "family": "rooms",
+      "fault_mode": 0,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.26029679916337045,
+        "final_coverage": 0.4942016899585724,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "a13954b458bd605a5333b980405b292dfe9055795e09f4bda3640d349703b0a4",
+        "event_final": 2048,
+        "local_nodes": [
+          543,
+          543,
+          543,
+          543
+        ],
+        "global_nodes": [
+          502,
+          502,
+          502,
+          502
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          23,
+          23,
+          23,
+          23
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "23c9ff54ef0a846c4e31fbc8d26eba3a0e49d8b6b708b3e28d2344cf36c7cffd",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "b4e5ba99749482e0918139be773aeeb6b0399adb308f1e62eeb4064879392307",
+      "method_id": "nf_off",
+      "family": "corridor",
+      "fault_mode": 0,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.2862875243072267,
+        "final_coverage": 0.522878110408783,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "b4e5ba99749482e0918139be773aeeb6b0399adb308f1e62eeb4064879392307",
+        "event_final": 2048,
+        "local_nodes": [
+          497,
+          498,
+          497,
+          497
+        ],
+        "global_nodes": [
+          493,
+          495,
+          493,
+          493
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "c9fbcb9f4a8c8d244c6388a63af74b4230280d53493b7a302a43efdb410f7d45",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "9e1a7db660340cff8c6fccb6f9a484ec5ecf2e5d69135d5b37ba9b4536736383",
+      "method_id": "nf_off",
+      "family": "hybrid",
+      "fault_mode": 0,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.4416904635145329,
+        "final_coverage": 0.8716265559196472,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "9e1a7db660340cff8c6fccb6f9a484ec5ecf2e5d69135d5b37ba9b4536736383",
+        "event_final": 2048,
+        "local_nodes": [
+          360,
+          360,
+          356,
+          359
+        ],
+        "global_nodes": [
+          336,
+          336,
+          334,
+          335
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          29,
+          29,
+          29,
+          29
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "48917b2bf6480a53b196f6b5a0c0704d9a37bd25d50ba8dcd565b0a7ef8c5788",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "101dd12c341755902583be20d60b50ac56854b59ed7d4e061a7146ec16ba9acf",
+      "method_id": "nf_off",
+      "family": "easy",
+      "fault_mode": 1,
+      "outcome": "success",
+      "active_events": 1985,
+      "metrics": {
+        "auc": 0.5453948443428089,
+        "final_coverage": 0.9972500205039978,
+        "observed_rounds": 497,
+        "outcome": "success",
+        "success": true,
+        "success_event_offset": 0,
+        "success_round": 497,
+        "timeout": false
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "101dd12c341755902583be20d60b50ac56854b59ed7d4e061a7146ec16ba9acf",
+        "event_final": 1985,
+        "local_nodes": [
+          196,
+          186,
+          163,
+          183
+        ],
+        "global_nodes": [
+          141,
+          139,
+          126,
+          139
+        ],
+        "history_counts": [
+          498,
+          497,
+          497,
+          497
+        ],
+        "max_outgoing_degrees": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "ca09d4276a5409c28319d4c6645091fb85e282f6097fd06530482fa0f0b99dc1",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "818e447db868094ec7d92c4ef5792bb96ba1c064d85492abf90465a69ef5f153",
+      "method_id": "nf_off",
+      "family": "difficult",
+      "fault_mode": 1,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.5308402037844644,
+        "final_coverage": 0.9834141135215759,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "818e447db868094ec7d92c4ef5792bb96ba1c064d85492abf90465a69ef5f153",
+        "event_final": 2048,
+        "local_nodes": [
+          189,
+          185,
+          189,
+          191
+        ],
+        "global_nodes": [
+          163,
+          159,
+          163,
+          165
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "54f099e8347bac1700cd5149cc069aab4b88315ebf58386e920fcd2aef4df8e5",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "ab6bec5317ca69f8df0d91490e7155239bb442904e61c85390c8497cf27c0e45",
+      "method_id": "nf_off",
+      "family": "rooms",
+      "fault_mode": 1,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.26029679916337045,
+        "final_coverage": 0.4942016899585724,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "ab6bec5317ca69f8df0d91490e7155239bb442904e61c85390c8497cf27c0e45",
+        "event_final": 2048,
+        "local_nodes": [
+          543,
+          543,
+          543,
+          543
+        ],
+        "global_nodes": [
+          502,
+          502,
+          502,
+          502
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          23,
+          23,
+          23,
+          23
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "d7c211eb42057f1967b6b3f3b848543e8e874b5b95690b0cd3631e286dde41b3",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "f1ade978a63da345972d3e2aca0ba70b6c64ab71b62a3e106c10bfed6a0204db",
+      "method_id": "nf_off",
+      "family": "corridor",
+      "fault_mode": 1,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.2862875243072267,
+        "final_coverage": 0.522878110408783,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "f1ade978a63da345972d3e2aca0ba70b6c64ab71b62a3e106c10bfed6a0204db",
+        "event_final": 2048,
+        "local_nodes": [
+          497,
+          498,
+          497,
+          497
+        ],
+        "global_nodes": [
+          493,
+          495,
+          493,
+          493
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "cae297d99ea27b3879b716dbf5b2b008848131dc68c22a3d96bfc64ddb856073",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "8529dbe608dab9833370d06597b2a1167eb787bf879536de23d38c0e7c9b05d1",
+      "method_id": "nf_off",
+      "family": "hybrid",
+      "fault_mode": 1,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.4416904635145329,
+        "final_coverage": 0.8716265559196472,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "8529dbe608dab9833370d06597b2a1167eb787bf879536de23d38c0e7c9b05d1",
+        "event_final": 2048,
+        "local_nodes": [
+          360,
+          360,
+          356,
+          359
+        ],
+        "global_nodes": [
+          336,
+          336,
+          334,
+          335
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          29,
+          29,
+          29,
+          29
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "4f2b44af9f23495f7b6d0e72b7aa5de663cce6632686b3d9b33ea80ddf4bc501",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "d71e845ca42c797332f6dc972bb1612872bdc99c689f2a6860175350f488dd43",
+      "method_id": "nf_off",
+      "family": "easy",
+      "fault_mode": 2,
+      "outcome": "success",
+      "active_events": 1985,
+      "metrics": {
+        "auc": 0.5453948443428089,
+        "final_coverage": 0.9972500205039978,
+        "observed_rounds": 497,
+        "outcome": "success",
+        "success": true,
+        "success_event_offset": 0,
+        "success_round": 497,
+        "timeout": false
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "d71e845ca42c797332f6dc972bb1612872bdc99c689f2a6860175350f488dd43",
+        "event_final": 1985,
+        "local_nodes": [
+          196,
+          186,
+          163,
+          183
+        ],
+        "global_nodes": [
+          141,
+          139,
+          126,
+          139
+        ],
+        "history_counts": [
+          498,
+          497,
+          497,
+          497
+        ],
+        "max_outgoing_degrees": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "a3d080417760be817c1fd7b43dc7f57ec05d6f36f08731ef8013321e57184470",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": 256,
+      "burst_window_emitted_bytes": 0,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "4f115883142a8e640d2d22e262f2a00e172b062e96054e4e9db1bf52efbe6e8f",
+      "method_id": "nf_off",
+      "family": "difficult",
+      "fault_mode": 2,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.5308402037844644,
+        "final_coverage": 0.9834141135215759,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "4f115883142a8e640d2d22e262f2a00e172b062e96054e4e9db1bf52efbe6e8f",
+        "event_final": 2048,
+        "local_nodes": [
+          189,
+          185,
+          189,
+          191
+        ],
+        "global_nodes": [
+          163,
+          159,
+          163,
+          165
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "0229e881e9104b6c3a3a673ad03ed19d1934a61b8c4639bab1477ab78000c219",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": 256,
+      "burst_window_emitted_bytes": 0,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "14b64453e1e68e9f568af8bc4385dfb37c29a90c4e1d0c248a16e2441b208414",
+      "method_id": "nf_off",
+      "family": "rooms",
+      "fault_mode": 2,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.26029679916337045,
+        "final_coverage": 0.4942016899585724,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "14b64453e1e68e9f568af8bc4385dfb37c29a90c4e1d0c248a16e2441b208414",
+        "event_final": 2048,
+        "local_nodes": [
+          543,
+          543,
+          543,
+          543
+        ],
+        "global_nodes": [
+          502,
+          502,
+          502,
+          502
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          23,
+          23,
+          23,
+          23
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "1134132260c2736f9665fec2988a5a7f5f533578311c320773d0b856509c598b",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": 256,
+      "burst_window_emitted_bytes": 0,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "e1947129d105a11ec28a54bc3fc97869a9376a7c846e49dccfeebeaa73bd77a8",
+      "method_id": "nf_off",
+      "family": "corridor",
+      "fault_mode": 2,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.2862875243072267,
+        "final_coverage": 0.522878110408783,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "e1947129d105a11ec28a54bc3fc97869a9376a7c846e49dccfeebeaa73bd77a8",
+        "event_final": 2048,
+        "local_nodes": [
+          497,
+          498,
+          497,
+          497
+        ],
+        "global_nodes": [
+          493,
+          495,
+          493,
+          493
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "d99f7ecc6a01762658eb2e14d01cbe124510d65023a40daf4a65eda0e4bf594d",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": 256,
+      "burst_window_emitted_bytes": 0,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "2757f3ab9b34cd62596978e8d910cfd832f2c7f11b634c441f3ce31175cba180",
+      "method_id": "nf_off",
+      "family": "hybrid",
+      "fault_mode": 2,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.4416904635145329,
+        "final_coverage": 0.8716265559196472,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 0,
+      "graph_terminal": {
+        "result_id": "2757f3ab9b34cd62596978e8d910cfd832f2c7f11b634c441f3ce31175cba180",
+        "event_final": 2048,
+        "local_nodes": [
+          360,
+          360,
+          356,
+          359
+        ],
+        "global_nodes": [
+          336,
+          336,
+          334,
+          335
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          29,
+          29,
+          29,
+          29
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "f165df3547bec3ebec009236583cd67f4cdd806ce42a0b3963ea0d80d63058c3",
+      "physical_delivery_opportunities": 0,
+      "actual_blocked_copies": 0,
+      "delivered_copies": 0,
+      "burst_window_active_events": 256,
+      "burst_window_emitted_bytes": 0,
+      "last_emission_event": null
+    },
+    {
+      "result_id": "9c9c1893a91d1d0f7ef1f1d70a41bad65191ed589f2fea2685acdc54aa62d15c",
+      "method_id": "nf_mixed",
+      "family": "easy",
+      "fault_mode": 1,
+      "outcome": "success",
+      "active_events": 1989,
+      "metrics": {
+        "auc": 0.5419964830834942,
+        "final_coverage": 0.9972500205039978,
+        "observed_rounds": 498,
+        "outcome": "success",
+        "success": true,
+        "success_event_offset": 0,
+        "success_round": 498,
+        "timeout": false
+      },
+      "spent_bytes": 32724,
+      "graph_terminal": {
+        "result_id": "9c9c1893a91d1d0f7ef1f1d70a41bad65191ed589f2fea2685acdc54aa62d15c",
+        "event_final": 1989,
+        "local_nodes": [
+          222,
+          185,
+          196,
+          201
+        ],
+        "global_nodes": [
+          166,
+          136,
+          144,
+          149
+        ],
+        "history_counts": [
+          499,
+          498,
+          498,
+          498
+        ],
+        "max_outgoing_degrees": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "3712d7c0f4b1d7c8aed5d2daa30cc98bfb4dd7fd37a2209bcb710b33da87d7da",
+      "physical_delivery_opportunities": 742,
+      "actual_blocked_copies": 235,
+      "delivered_copies": 507,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": 1139
+    },
+    {
+      "result_id": "2eeaac3084fa28634d524d0eaa7a87df47bb4976b6f86db28577d595f76aab54",
+      "method_id": "nf_mixed",
+      "family": "difficult",
+      "fault_mode": 1,
+      "outcome": "success",
+      "active_events": 1939,
+      "metrics": {
+        "auc": 0.5477312880757381,
+        "final_coverage": 0.9916563034057617,
+        "observed_rounds": 485,
+        "outcome": "success",
+        "success": true,
+        "success_event_offset": 2,
+        "success_round": 485,
+        "timeout": false
+      },
+      "spent_bytes": 32724,
+      "graph_terminal": {
+        "result_id": "2eeaac3084fa28634d524d0eaa7a87df47bb4976b6f86db28577d595f76aab54",
+        "event_final": 1939,
+        "local_nodes": [
+          120,
+          273,
+          256,
+          133
+        ],
+        "global_nodes": [
+          80,
+          212,
+          218,
+          92
+        ],
+        "history_counts": [
+          486,
+          486,
+          486,
+          485
+        ],
+        "max_outgoing_degrees": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "3ee13618a529f7739dd203bad1c9e0b3c4c2e0c361817320526b82e8cfb55348",
+      "physical_delivery_opportunities": 365,
+      "actual_blocked_copies": 114,
+      "delivered_copies": 251,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": 1139
+    },
+    {
+      "result_id": "505e1ec4b9dc93e3c47317ab6a0cbf8bbb3e0da647ec1bbc78829660cc79aedb",
+      "method_id": "nf_mixed",
+      "family": "rooms",
+      "fault_mode": 1,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.31916259542049374,
+        "final_coverage": 0.5591561794281006,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 32724,
+      "graph_terminal": {
+        "result_id": "505e1ec4b9dc93e3c47317ab6a0cbf8bbb3e0da647ec1bbc78829660cc79aedb",
+        "event_final": 2048,
+        "local_nodes": [
+          579,
+          579,
+          580,
+          548
+        ],
+        "global_nodes": [
+          540,
+          540,
+          541,
+          501
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          25,
+          25,
+          24,
+          26
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "88aafeb4c05d240af0bb9bf1b39c48f630f1b81db8072c91c708505d5752371e",
+      "physical_delivery_opportunities": 480,
+      "actual_blocked_copies": 161,
+      "delivered_copies": 319,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": 1139
+    },
+    {
+      "result_id": "afb4b9fd711b5730709c229c9987bf5dbff70ae130fb5396df2b5bcc542ca00a",
+      "method_id": "nf_mixed",
+      "family": "corridor",
+      "fault_mode": 1,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.2853141519917699,
+        "final_coverage": 0.5222297310829163,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 32724,
+      "graph_terminal": {
+        "result_id": "afb4b9fd711b5730709c229c9987bf5dbff70ae130fb5396df2b5bcc542ca00a",
+        "event_final": 2048,
+        "local_nodes": [
+          497,
+          499,
+          499,
+          2
+        ],
+        "global_nodes": [
+          493,
+          493,
+          493,
+          1
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          30,
+          30,
+          30,
+          2
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "1f7c17c53feae94283e8fa7be0742a723e72ecdf79b3b1051ab301552dac6e45",
+      "physical_delivery_opportunities": 350,
+      "actual_blocked_copies": 100,
+      "delivered_copies": 250,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": 1139
+    },
+    {
+      "result_id": "b0fcab23c93c001954e451e354dc99df8f1909b65a63105c253aeacf946162d4",
+      "method_id": "nf_mixed",
+      "family": "hybrid",
+      "fault_mode": 1,
+      "outcome": "timeout",
+      "active_events": 2048,
+      "metrics": {
+        "auc": 0.44169074069941416,
+        "final_coverage": 0.8716265559196472,
+        "observed_rounds": 512,
+        "outcome": "timeout",
+        "success": false,
+        "success_event_offset": null,
+        "success_round": null,
+        "timeout": true
+      },
+      "spent_bytes": 32724,
+      "graph_terminal": {
+        "result_id": "b0fcab23c93c001954e451e354dc99df8f1909b65a63105c253aeacf946162d4",
+        "event_final": 2048,
+        "local_nodes": [
+          374,
+          381,
+          379,
+          377
+        ],
+        "global_nodes": [
+          341,
+          345,
+          340,
+          341
+        ],
+        "history_counts": [
+          513,
+          513,
+          513,
+          513
+        ],
+        "max_outgoing_degrees": [
+          28,
+          29,
+          28,
+          29
+        ],
+        "overflow": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "path_failed": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "trace_sha256": "86e55443ee58d0682c56e0b94753cef985cfbc8ffb42de0c0e791e1f13be741c",
+      "physical_delivery_opportunities": 724,
+      "actual_blocked_copies": 205,
+      "delivered_copies": 519,
+      "burst_window_active_events": null,
+      "burst_window_emitted_bytes": null,
+      "last_emission_event": 1139
+    }
+  ]
+}

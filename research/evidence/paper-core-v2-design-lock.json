@@ -1,0 +1,1081 @@
+{
+  "design": {
+    "bootstrap_repetitions": 10000,
+    "bootstrap_seed": 20261119,
+    "bucket": 768,
+    "capacity": 1024,
+    "cfg": "configs/benchmark_capacity1024.json",
+    "link_conditions": [
+      {
+        "burst_duration": 64,
+        "burst_start": 128,
+        "dropout_probability": 0.0,
+        "fault_mode": 0,
+        "name": "normal"
+      },
+      {
+        "burst_duration": 64,
+        "burst_start": 128,
+        "dropout_probability": 0.3,
+        "fault_mode": 1,
+        "name": "dropout_0.3"
+      },
+      {
+        "burst_duration": 64,
+        "burst_start": 128,
+        "dropout_probability": 0.0,
+        "fault_mode": 2,
+        "name": "burst_128_191"
+      }
+    ],
+    "map_selection": "SHA256(UTF-8(paper-core-v2|canonical_hash|scenario_hash)); tie by source-relative path",
+    "maps_per_stratum": 12,
+    "method_ids": [
+      "nf_off",
+      "nf_mixed"
+    ],
+    "n_agents": 4,
+    "n_maps": 48,
+    "per_robot_budget_bytes": 8192,
+    "planned_episodes": 576,
+    "planned_key_fields": [
+      "scenario_hash",
+      "scenario_seed",
+      "link_condition_name",
+      "method_id"
+    ],
+    "planned_key_sha256": "a3b92a41b0b5378ef13609735cd1ee3409b523f1ced08b0af5816d8f0ce0bb90",
+    "primary_contrast": "normal:nf_mixed_minus_nf_off",
+    "primary_endpoint": "physical_coverage_auc_512",
+    "seeds": [
+      0,
+      1
+    ],
+    "split": "test",
+    "training_required_for_core": false
+  },
+  "documentation_main_commit": "890de64d1764fe00fc8ae0dc2ba9be9e47755ca4",
+  "engineering_base_commit": "98aa3206dd28af091e245ff9963759f8279f0221",
+  "maps": [
+    {
+      "anchor": [
+        505,
+        55
+      ],
+      "bucket": 768,
+      "canonical_hash": "2be2f5bd18952aafae12b7f0121fec075e7cbb741d39f8871ab134925206a270",
+      "family": "corridor",
+      "occupancy_hash": "c09cbc1ac0cf1057c9056eda375d72c777a8b78093bcee3eb9bfff744141071b",
+      "path": "DungeonMaps/test/corridor/382.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "9f75221e4e0283361af48a9e4b98fe1be48c3008c6f032f35fbd2a24f94379ff",
+      "scenario_hash": "8e6a61a1c5cb7e1d74ff8f19a202780627933b50da0bb1a27f0e8b82c34aabdd",
+      "source": "ir2",
+      "split": "test",
+      "valid_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "anchor": [
+        277,
+        236
+      ],
+      "bucket": 768,
+      "canonical_hash": "19543aeb452c2888b4121e90084c2f53f8921936e3a5aa91ac05c17bccf5ec3c",
+      "family": "corridor",
+      "occupancy_hash": "8d77c9c7e078d11d9524184429a45a8cb9539911831cd4eda6496cad2cac2c7b",
+      "path": "DungeonMaps/test/corridor/213.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "f66259c76766128cc36cbcd7fde2382089e7785c99daad7be07ea333312dab49",
+      "scenario_hash": "8b0b7f9a044e23d68818bfb76c59a681bd7e5d0b842f7310051f04bb9c00e85d",
+      "source": "ir2",
+      "split": "test",
+      "valid_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "anchor": [
+        550,
+        424
+      ],
+      "bucket": 768,
+      "canonical_hash": "10daed4d17d3793d708834f77f24057b731dccb1d9cd240a3346a9e593da4f2a",
+      "family": "corridor",
+      "occupancy_hash": "a8c49f7bcd065ca14763c2138388122896f81e2fc1a7eee788a6df688b35cec5",
+      "path": "DungeonMaps/test/corridor/104.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "06bf851acefb04edb9fd3012af95ac68b8dba6bb5a83b3e849664f368d4f5848",
+      "scenario_hash": "c72c02b739e4c2141fffac5705b9a56fb461dd3cbd8e706bc49e9f85cf4b6db4",
+      "source": "ir2",
+      "split": "test",
+      "valid_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "anchor": [
+        157,
+        304
+      ],
+      "bucket": 768,
+      "canonical_hash": "2c6d8138dac853c9cc9d90133fcef34fab2e4fdde82c64721030112830f30660",
+      "family": "corridor",
+      "occupancy_hash": "cac66e435e7260a31f896043df01f8c934db10e4808a55c9740e5124fd241711",
+      "path": "DungeonMaps/test/corridor/118.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "ccbe10dcc5c955de8235e880c707d1b5d74340bb9c7e02c1974799c00cc58a9b",
+      "scenario_hash": "3ab921ef5602d5ddcf150a26abf3fe0a83aacfb52f70daaed8ee047d4dbffc33",
+      "source": "ir2",
+      "split": "test",
+      "valid_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "anchor": [
+        492,
+        135
+      ],
+      "bucket": 768,
+      "canonical_hash": "3ba2bcc0e0f4445db880a9da498d33d306d2fa10e80376ae199dfb5f6153ff04",
+      "family": "corridor",
+      "occupancy_hash": "5a350cd5be81f84714e7405ecbe5a065e3124add3824bbee481453aa4cc22449",
+      "path": "DungeonMaps/test/corridor/45.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "14801a490d354c0088ec48f1a3e765b5f65faf7b2c253c12dfe559043946cab4",
+      "scenario_hash": "c2268048ee26ae06e93ab70a14f936b336a6db0a55ef02b9d6e002d5ab24a5d5",
+      "source": "ir2",
+      "split": "test",
+      "valid_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "anchor": [
+        174,
+        116
+      ],
+      "bucket": 768,
+      "canonical_hash": "24d51a449980317116152306405762cc391897eaa8e3ec9181fb0cccf07e7bbb",
+      "family": "corridor",
+      "occupancy_hash": "99e06548a2ef772d1daca2a248f56447aa1cef76b019ea8a9b15c055d2b013b6",
+      "path": "DungeonMaps/test/corridor/101.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "fccdb93b2c3202f3ac6a4a7fac07dd59a4c1045a6e78be7c2a7fe7072c684124",
+      "scenario_hash": "627a36c90bdbeb40301eb40ba4775b0bd2a3e7ff27d6b114c6537093bb24e833",
+      "source": "ir2",
+      "split": "test",
+      "valid_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "anchor": [
+        566,
+        304
+      ],
+      "bucket": 768,
+      "canonical_hash": "469e7ea6476d604a88794f2ea1c7945361583d1ff7be33be392d9fe3c415a175",
+      "family": "corridor",
+      "occupancy_hash": "b1bffbe3c4443bf4379ebd768ba0b33e733d44b016c05d2dadc0c7bc60f82fdc",
+      "path": "DungeonMaps/test/corridor/399.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "b992ceeff02da47fedab8ac6fa16c2a211346a3bf4b99f407231fb19713a19b6",
+      "scenario_hash": "0a001b76006d2b16686043988f31ced5c08aaca12accbe2470cfc779858c851c",
+      "source": "ir2",
+      "split": "test",
+      "valid_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "anchor": [
+        253,
+        238
+      ],
+      "bucket": 768,
+      "canonical_hash": "04e792dbf1ad198d80b07ceb8fa14ad31806a1072576a6e0f36bba5002803233",
+      "family": "corridor",
+      "occupancy_hash": "2308436f4b181ea24d9c5cb742763e3147ef76a2ff93a453331bfc4a5ac5d048",
+      "path": "DungeonMaps/test/corridor/200.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "ab65fe4aad7c606fdd03254ba41a05c8f6d1affa65e13d4c27a651717fab208c",
+      "scenario_hash": "ae5f4f2960bbe1e2a766187f8461385703e114aa018e0da46c01ff329f71aa8d",
+      "source": "ir2",
+      "split": "test",
+      "valid_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "anchor": [
+        551,
+        167
+      ],
+      "bucket": 768,
+      "canonical_hash": "5bc25b833ed395fed390a1c4b9376d7953b9c2c7ebad745f7077f41bec381126",
+      "family": "corridor",
+      "occupancy_hash": "af9a473d28b0a63992bff71d13b32c4bf6d20fece5a2f8558051c760fdc20b8f",
+      "path": "DungeonMaps/test/corridor/229.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "555761580050eb9e71c5385bc524950f1baf945f67b264b4ed38efac58e53a62",
+      "scenario_hash": "295a9819ca1ad9d6d4b706b115bca57e395aaa0cb568fc0ff07aa8f303377027",
+      "source": "ir2",
+      "split": "test",
+      "valid_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "anchor": [
+        424,
+        110
+      ],
+      "bucket": 768,
+      "canonical_hash": "292ae3c63f98efa30d5546b2eea61b4fb4cec5734e34827f267bb09cadcc1103",
+      "family": "corridor",
+      "occupancy_hash": "546a88b3480e649eee6e2ab876e0975cb6c03abd2bb8daecf39a8da13e31719b",
+      "path": "DungeonMaps/test/corridor/27.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "ca0ac567d0b8b7b82efa58b92eaad425680250d40fe9818491c18b4e19e5b3b4",
+      "scenario_hash": "1a16b4da2b11e7579cef53696e9aacbe8e13b2893c981e90f2404f40bb6f77ad",
+      "source": "ir2",
+      "split": "test",
+      "valid_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "anchor": [
+        408,
+        301
+      ],
+      "bucket": 768,
+      "canonical_hash": "22c8d88e1c2cefd8c78e0ba3e22f0b2b58b4fe6c44e076bd574136a6f9edfafa",
+      "family": "corridor",
+      "occupancy_hash": "9df8e197326a45a241d4f167b6e9fac1cd6ff672f7f3a5ee82334c0e0f2ab824",
+      "path": "DungeonMaps/test/corridor/303.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "6605e65819b3320a056480035a9b049f51d2d8a0077a48b849c46557a0728415",
+      "scenario_hash": "33f96f4bdaaac3812a23eca9465740571966800ab3c295277dce5266be934fce",
+      "source": "ir2",
+      "split": "test",
+      "valid_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "anchor": [
+        555,
+        351
+      ],
+      "bucket": 768,
+      "canonical_hash": "27fcabe6faf4bff78a8971c2814758850c0fd56970ba4e8d99757780e72f099a",
+      "family": "corridor",
+      "occupancy_hash": "fd4e6b79e7e32950e95b25bc7fcadcf1ba261384b183a25d52c10cf7d3c67ca4",
+      "path": "DungeonMaps/test/corridor/62.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "d86a6f26a1d6cc3aecbbbcdc2938d33cbdbdbe824fa12417298175c1135e0b11",
+      "scenario_hash": "ece2a65e0dd170e26b22394da7177c3a8f085d0cfcdd9af658b9f34aeaecc931",
+      "source": "ir2",
+      "split": "test",
+      "valid_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "anchor": [
+        11,
+        11
+      ],
+      "bucket": 768,
+      "canonical_hash": "15c53030c7789f8abb9d7be1558ec7f205b08c5ecb299accd03c55dccccd66db",
+      "family": "corridor",
+      "occupancy_hash": "3adc53f35a76dc4897f84f87fcbf0baa0d6a3b8135f773183ce7299df83ae9f0",
+      "path": "artifacts/maps/procedural/test/test_corridor_00041.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "42b7a265baed5b53a0025386760ab791efa6b300b9caa139f12ac205db157abb",
+      "scenario_hash": "7aa815504d93dec19a91dc20f4152fdc97631d3346273a769952e99c12c7d784",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        18,
+        23
+      ],
+      "bucket": 768,
+      "canonical_hash": "222b6d06e484eb9ebf3b7a6579360e4504668c4990b67a2f52baa68bb9b43f57",
+      "family": "corridor",
+      "occupancy_hash": "b134a913c2e9f803909dfa1085adee9fbde5d1860c88344aef0be94ae125154c",
+      "path": "artifacts/maps/procedural/test/test_corridor_00033.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "04cc59b286a0a61abd837d8a083dcb01cae2f501a4119f75db1498eb98091d6b",
+      "scenario_hash": "91b8e89d8db3487eac8caf0cf22221b26d64920f904c64dba53d0785af14fa1b",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        22,
+        20
+      ],
+      "bucket": 768,
+      "canonical_hash": "254f5362a23c67ab2e9144b2db5671578bda79ed20ceee5f34da3be03f76b110",
+      "family": "corridor",
+      "occupancy_hash": "dc84e840d602583522aadf7176c4ed642562d43237581063e78a91eada8c9526",
+      "path": "artifacts/maps/procedural/test/test_corridor_00015.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "098730113127fada4b5328c56b1ae0ba070f7e33aa50ba2f90b703a11b5bbfa8",
+      "scenario_hash": "bb1088aef785e94bfbef9929afebbc6aa1df4a6056fd96798b281cdc1399890c",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        15,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "00aa714f187c2abc2626b59f678360d519c3d785bb7334ec49cab64f9be9ff3f",
+      "family": "corridor",
+      "occupancy_hash": "2a537eef5988c6124c9147e419850b59ab1b70309a609a96ac07a12edddf13a3",
+      "path": "artifacts/maps/procedural/test/test_corridor_00092.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "96e351a83b7c0a517d2a4c29d3d9283bc320cd6956b73d89cc9191d77c9259cc",
+      "scenario_hash": "63845004e80a179e558c515e94b9e08282c5503e2c0e5935e01257e23ae679c5",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        21,
+        20
+      ],
+      "bucket": 768,
+      "canonical_hash": "4423450f36acf81eab22df98355becc03f12b86f1dbc818b7102902e7812ccdc",
+      "family": "corridor",
+      "occupancy_hash": "dc3e8fcede1f649563c6a62b93e071b7efbb8003a5263a8c749d85608ff6634f",
+      "path": "artifacts/maps/procedural/test/test_corridor_00039.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "f10dca4c879cc4606d90b839e6b2669ea0664e8a382fb2640b690980bada0a72",
+      "scenario_hash": "7d42bd58dd16c1fb295e05449c456e99bf1db4122397ffafafe7e43ec50cd708",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        22,
+        16
+      ],
+      "bucket": 768,
+      "canonical_hash": "0dc0780af16242595befe2411fa8c71e695a8a9d02953676ab0c1363c83192e0",
+      "family": "corridor",
+      "occupancy_hash": "6eb03f9a5ce120c45bcb323b03f51a6723b092f0bea786343a716799d0d0dea9",
+      "path": "artifacts/maps/procedural/test/test_corridor_00040.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "e0f07d7983864756a2ca72d26eb3e9423e438c3d4d6cf0e7767295df087d356a",
+      "scenario_hash": "2cfa5c8163c45b95c9258e4df5b101907a4710abe4f06fd3d356389a5ae0f876",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        17,
+        17
+      ],
+      "bucket": 768,
+      "canonical_hash": "0dc2eee00bee791848dbd3de924aa8467cef596d130f3bbdc3395e532dee4541",
+      "family": "corridor",
+      "occupancy_hash": "d67f3ce43b6226acb29c67afb5347d6f0a027ba1b91a9d7155887f6291769681",
+      "path": "artifacts/maps/procedural/test/test_corridor_00020.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "4d4550847cac260eaf7ad891f9c9340f512deb1fcd2191d94cb2f8bfcaa382cb",
+      "scenario_hash": "5ad86021dd3c2ccbf2b7b4249ee8d1e04b61c98ef158fb05273e0129a13a56bc",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        15,
+        18
+      ],
+      "bucket": 768,
+      "canonical_hash": "3473cc7fcab1389652049b2709e498afc422f86a05350221df92313075caa8b8",
+      "family": "corridor",
+      "occupancy_hash": "88a15cf99529aef734ce75198e597371dc9b8848895ce792cca6364723695c22",
+      "path": "artifacts/maps/procedural/test/test_corridor_00030.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "ea7d8bea3c30e9ca3893aa205eda4ff9706013e6b097f43dda8a09c39d16302d",
+      "scenario_hash": "2c7e0d0aeb8c0a1a3e87d0df71e27f2754feecdf61f4bbb4a99b7e8608118166",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        22,
+        22
+      ],
+      "bucket": 768,
+      "canonical_hash": "27cfb2296beccee9c011a0b0e0e1a689dea84de2298914082a974cc42c585967",
+      "family": "corridor",
+      "occupancy_hash": "628d1c7621c369fc4888804f65fc588badea07cdb0c68147b9f1c18c02965470",
+      "path": "artifacts/maps/procedural/test/test_corridor_00025.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "a558b319daf4a92a143eead9e6cfcb0a31714aa074e305782096bc21cc9fc469",
+      "scenario_hash": "e1e3f6828050345ac7cabfd97e9dc34059615671b078acf7f9f2dc7486b56feb",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        15,
+        19
+      ],
+      "bucket": 768,
+      "canonical_hash": "1657f82866cf6ac8621b27a5610bbc93a678497785f2c3e08bb356d0b11856e0",
+      "family": "corridor",
+      "occupancy_hash": "eec3adae4c92ef1b51adeee4b972666c5490e5da26f26f9bce736c85abd9c740",
+      "path": "artifacts/maps/procedural/test/test_corridor_00035.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "754f773e98196d0219b030bddf0fc7ba4c9ea93a66e08c09df4773a41ed0154c",
+      "scenario_hash": "d3b7be5b67086c47ee8ba3617e1881d893e68ffcbca1986138d30f5b00600d43",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        17,
+        17
+      ],
+      "bucket": 768,
+      "canonical_hash": "05a0d3bbc2078352a62b7a2fa94a34d78b31bf8b9a2a8bc1732ae3355e6fbdc7",
+      "family": "corridor",
+      "occupancy_hash": "05a0d3bbc2078352a62b7a2fa94a34d78b31bf8b9a2a8bc1732ae3355e6fbdc7",
+      "path": "artifacts/maps/procedural/test/test_corridor_00091.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "15120916c0564367e1b8b54c1ac32acf532b8647efec00ac0586d8ed8c75a777",
+      "scenario_hash": "03d1b9e83369005df9bddd92c64b1b7c20f8ee022a16493eb37aef6a0d0e7630",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        25,
+        20
+      ],
+      "bucket": 768,
+      "canonical_hash": "315492e161cf4a92d80bac3fbfc7e2f0d99692e03c3f504b17fc7719d16fc94a",
+      "family": "corridor",
+      "occupancy_hash": "f29755d725839a4e754c5d1d63129504c1d20bd7f19b1c3fbf1e9ced98fefcdc",
+      "path": "artifacts/maps/procedural/test/test_corridor_00079.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "fb6b33e9fdca169d91aa434a1b79a3e4d794f4320623aafd591bef27fd64eece",
+      "scenario_hash": "e61b8d7c4b18ad8ced35308e0dbef403853cbd4146ef8ec21a3e60bb84d496f4",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        14,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "2cc6c10ae2d4d2498feef7c82e7439bee5210418127d5ec91ddc5b7913dda892",
+      "family": "hybrid",
+      "occupancy_hash": "7b64729848a1e12d55b2e8accf1a0a656cc04ae23b4501eee9dd58f9df3ec4e7",
+      "path": "artifacts/maps/procedural/test/test_hybrid_00097.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "6ae48e541fb4dc7cfae3f5d1b404bd0fc3ee5e29b1ca214c7eb12fcc2b8ef3e8",
+      "scenario_hash": "bb443581256ad4f6197dba43195e6633a0bfefc1c65a6b8ae388d5dc5f2d8fbc",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        14,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "00e3a1385fd759ce0457e2b50bd4d5936fffeecd32135496677ee3668ac2bd4d",
+      "family": "hybrid",
+      "occupancy_hash": "c3678ba7c1b92baa8775d3c0d86b573d857e9a33037fa9c64d4689195c4cf328",
+      "path": "artifacts/maps/procedural/test/test_hybrid_00068.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "79e4397bebe07d29474d8a86fa8609d250b2a48ae5f4f411c4ceeddce8a0c2d1",
+      "scenario_hash": "c789cf53002f7d837f9c84834e24117733302483b686ff92a0639f4986118c6d",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        14,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "0e35103d341c8b52dc2dbd671e8022091a78448ce757a4206ade93af19609cba",
+      "family": "hybrid",
+      "occupancy_hash": "61e8b1316858b689b18ba592da65926baee3505ac1d64cffa789dac11306c06e",
+      "path": "artifacts/maps/procedural/test/test_hybrid_00026.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "8ad6fe178c6206678802cac0c23e4c2ceb394590106b55ff434fdbc0631f1eef",
+      "scenario_hash": "6f1cc64a634faa3709e42ab2e4d0a2b8f7fb8d24c8de24255b7c52612191a142",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        14,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "04b8989037ee4a02821525c346f22aef0fba4e848035358c3dcdab1488363ea8",
+      "family": "hybrid",
+      "occupancy_hash": "04b8989037ee4a02821525c346f22aef0fba4e848035358c3dcdab1488363ea8",
+      "path": "artifacts/maps/procedural/test/test_hybrid_00013.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "9f7b6e874c7c6f90df269b0847c94593335c3506540a50fd35d76d83229d6836",
+      "scenario_hash": "288e4eda9218924a02e03129b118ba274535a7a2a83c036c299791140fd22c87",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        14,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "026992e430e1a7cac9aac298dca68959efb555120d3bab173d4b8490c7d16873",
+      "family": "hybrid",
+      "occupancy_hash": "5a95bcceddf34a06179e7dc9c2e0eeacc57c79d0e4226719b7bd50a44c01a466",
+      "path": "artifacts/maps/procedural/test/test_hybrid_00028.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "d37fe1b17a8bffa3e8f7b153451127a2b5994e93a6a1ec50f10a2d72b86f9111",
+      "scenario_hash": "c53b3af6de858606a310939793574b3488061e789ca1ed5f4cfb19d92139e6e7",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        14,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "4d5ffcaccf8ce09599dc46f26184bca16511881183818c2f41623b7403c8d768",
+      "family": "hybrid",
+      "occupancy_hash": "a2dd5e8f103e91339c8c48c5de2457f88fa16186c0200e402fd94bb7bf6fdaf9",
+      "path": "artifacts/maps/procedural/test/test_hybrid_00057.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "c4f3ea5407240b1cff757208c04749fb171de66f137fb6d8d99beddba2949725",
+      "scenario_hash": "c50e0c14dc16b6d1689818ad85ac5c11579d20e5e146bdc0d67eb318aa801d59",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        14,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "0ec6a7039f6798b6d0da1c37be78e0e7805fd2444e11900ab238ae625c7bfac9",
+      "family": "hybrid",
+      "occupancy_hash": "784f233753822da82f639c64dac9ad39fce38e65c79bae4ba3221622172b727e",
+      "path": "artifacts/maps/procedural/test/test_hybrid_00064.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "3be973f94f1415f95d4f4f3fa4dd4ff2f330f7ff323fd74251ecb05f0e28b857",
+      "scenario_hash": "b8b03873eff4976f696045cee6501442c888a6178831c31a13f566b13559fdbb",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        14,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "09d2c1ea041399dac8670348b5713769d6cb700b7f8ac10d0c8f04e33a6e7036",
+      "family": "hybrid",
+      "occupancy_hash": "d8d12ed276fb2912511caa03b2857bf6a09b6e5f0e45a3119cc531c6a9aa7316",
+      "path": "artifacts/maps/procedural/test/test_hybrid_00080.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "ab6c75530a8cea00782939cc9993f32ad698f50489291e1556625ecdce1f714b",
+      "scenario_hash": "39705209172f8cc7d613c8d081dc1b48d7ee0899f8863c9598bd1f5c21b9bca1",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        14,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "1fc3bc6922e9f42d8c1d1d8289a81701520fb1eb91d153e58e56d0accf11939c",
+      "family": "hybrid",
+      "occupancy_hash": "b6cb1afc0cdb01dfc2f63c0087e5405ffbe0d608dfd966802038d9c22641b421",
+      "path": "artifacts/maps/procedural/test/test_hybrid_00075.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "ee835a689e9a6026026a75d0b6da7834069fb1d909fa51621e820732ee82cc2d",
+      "scenario_hash": "6b0c56094ce6c6d776f86ddb78ca30650fb07737a48291eecf7dde01599ad77a",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        14,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "199bf876afe607e5629302995dc7a5d0261fa91c67476bee0afa2b7ee096c8f5",
+      "family": "hybrid",
+      "occupancy_hash": "4f0c5f1f697bb0be5ac03dfb12695a5006afe85de25921edeba64feb896243af",
+      "path": "artifacts/maps/procedural/test/test_hybrid_00024.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "40b19b9488feb2c8867f22051d9f526f5119972219d18bb0e1d76abf0eeb234a",
+      "scenario_hash": "9761c125dad83e99fca174df8f612a8872361e0c6d12bd13dd7fc1db0d7d7cbc",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        14,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "079934557cf6267712d9e63037fe454c79df16f8856ebf22a38ad306616c5071",
+      "family": "hybrid",
+      "occupancy_hash": "f2654ff1437aa069a426d7ef01d39aac80438bd9268cbf155909e68f2f2c0bdc",
+      "path": "artifacts/maps/procedural/test/test_hybrid_00009.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "8f7c92d659b8f178efeff2371c2bbed1961ae5b06691eaf754dfbd7b5994fd0d",
+      "scenario_hash": "9fbb7561f09bbb25adbea710f3867069c8b8abe314e3853a110b457bbbc0b1c1",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        14,
+        14
+      ],
+      "bucket": 768,
+      "canonical_hash": "2b595ef18b99b4a868f0306efbbe022583ce90bfdb0bdf382e64480979a63ee7",
+      "family": "hybrid",
+      "occupancy_hash": "c18b2bf9a2b505ae9165b58dbd52b4f9b33fbfe6353099888c53147709a0e6f5",
+      "path": "artifacts/maps/procedural/test/test_hybrid_00043.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "e488649dbef2f69f9f172b85402e4a315b1152f66a691755054123acc7286b74",
+      "scenario_hash": "8c48622d0f4f0f5445cf13cf51580e30acdd12e3910b9ae28e45c50a13416d4b",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "bucket": 768,
+      "canonical_hash": "0a163cd292620539a677398b12dca8d365badd9532c9dcc3e030565da5b3078a",
+      "family": "rooms",
+      "occupancy_hash": "0a163cd292620539a677398b12dca8d365badd9532c9dcc3e030565da5b3078a",
+      "path": "artifacts/maps/procedural/test/test_rooms_00018.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "dcc7282b234004a5d051fbd372683cde60e359308326e4442a6676fbbd058038",
+      "scenario_hash": "7cc0124791ac50b73b9bfae235899cd6fb3843bf63ff22b18249653acd701ff7",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "bucket": 768,
+      "canonical_hash": "461d9fd9e7b0c3466aa834338a4e993dbaeb805a71f2daf378b0d6cc8bd6abcd",
+      "family": "rooms",
+      "occupancy_hash": "461d9fd9e7b0c3466aa834338a4e993dbaeb805a71f2daf378b0d6cc8bd6abcd",
+      "path": "artifacts/maps/procedural/test/test_rooms_00056.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "b38535e7ffff55e8a1415869b8836bcc87507fcbe7b81004678e260feb296746",
+      "scenario_hash": "cbe78f8e5acf5a307a4285963186b2f0b2f7f2c0d53691599b2b720950b6d5c3",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "bucket": 768,
+      "canonical_hash": "12db7a5247863a4fdcda5f884cbe731c74e0a5a9ec6c1e1d0f3e2933e2740249",
+      "family": "rooms",
+      "occupancy_hash": "2fe3cc605f71e27373ca134b0151213748d0acc1a05bb57409ecff0bc5d7c661",
+      "path": "artifacts/maps/procedural/test/test_rooms_00007.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "cc167175cbf73f46a5d35c782bd19a0ad6d07b6ac8f28eb126a60937d69ae635",
+      "scenario_hash": "e994140a7cfff0fd3ca1c93d35c0a1c2276d0509d99247fda5fb1c4f2f89c0bf",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "bucket": 768,
+      "canonical_hash": "04a52450021622f3cf25578e0addefbe52fd646a2b014217eb433a94bb9895c7",
+      "family": "rooms",
+      "occupancy_hash": "f242b12105bb7d055dd382c8fc79595a7159eec4b789ccba05767a0baa9037ea",
+      "path": "artifacts/maps/procedural/test/test_rooms_00037.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "289d3fa5ac63a63e618515f5e71b874e90c10004a599810b76a0b77300328900",
+      "scenario_hash": "a39525cdfac07f16c6746a426b5b0305c552b14253585585ea4044b8db8f13ab",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "bucket": 768,
+      "canonical_hash": "027b2705e6600faeec3d730db0ae45c679e7c028055d16e5ea3992a214deab6f",
+      "family": "rooms",
+      "occupancy_hash": "cf4ff2d9b051c7807404096c28697b1c717263e6caf70af7ee1589d7e2596cac",
+      "path": "artifacts/maps/procedural/test/test_rooms_00041.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "3989d91a15c6c859f5c49db16c5291acec36f0ad1727680e062ba16603dfde02",
+      "scenario_hash": "d770631e4ab862ddc513b20035d84c7fd20d00b2cd7858fe4dc361811675a505",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "bucket": 768,
+      "canonical_hash": "09f94661019df231c932a2af0c7c325c9698ae3508d7231e2ae50488f502558e",
+      "family": "rooms",
+      "occupancy_hash": "eb3c904298b2612a590530e95013a8f8d2074e634a38c0e035da49515fdd0c61",
+      "path": "artifacts/maps/procedural/test/test_rooms_00094.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "97637a0d86607db5c687ac4402bd8b2061f7c24f745a9d0558ff1adb8a099544",
+      "scenario_hash": "775453522bab507b730c53d459aecd586b6ca771e26d1b71c3e9290777fe3bd7",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "bucket": 768,
+      "canonical_hash": "0ed555445b208c568c80b4fb81757b199c42d37e0eceaa6dfa8e2c80c01020ef",
+      "family": "rooms",
+      "occupancy_hash": "90169c66ae185be0a50407601803844089c78c01614447aa5420150a55fbcd5c",
+      "path": "artifacts/maps/procedural/test/test_rooms_00080.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "04cff5567dd0c57f3c4a7a5e006891e4703067c42f54b6ea0dfd619722607311",
+      "scenario_hash": "f2d921ce7582fd1911f2afa0e71b20eeb10dc91375f0f9d0b27fb92d76df0565",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "bucket": 768,
+      "canonical_hash": "14013cc37a35665a73971fe7b3934fbd071ca9d6314467f1bb6448e1db7423ec",
+      "family": "rooms",
+      "occupancy_hash": "c3be7a09ef29f8d0e246f4fb9e60b7d849e7dd2a060945c9c4430369cbe920c3",
+      "path": "artifacts/maps/procedural/test/test_rooms_00057.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "f11548da7f48bf0a66c2e035fb58f13158f4b4ce9fa4a3c39dc326dfc6f086fd",
+      "scenario_hash": "5bfcfcd86b9cb6e3a68fa347402debb45f6684c4c021751f813d58bed8d4add4",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "bucket": 768,
+      "canonical_hash": "1add7b094f6c06859cae254f2a25ad79cd3e9678ce0dc04195156fcd1e9bcd9d",
+      "family": "rooms",
+      "occupancy_hash": "37aa4d887e2e35d80ba4322f1481bbebb7e520d35dd587311995e6d36941849a",
+      "path": "artifacts/maps/procedural/test/test_rooms_00006.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "2a2ce976db8828b31bf52a906f6370e32537de422c2ea6a9752bdab81aa4da7e",
+      "scenario_hash": "7f9632aff696785be70a5416d38864781b7630ec1b1ec1185784227cd5ec23ef",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "bucket": 768,
+      "canonical_hash": "34b83eecb41f1683733fdd615cb972457e08a6c7f5b7c8a63dbe3774f2789495",
+      "family": "rooms",
+      "occupancy_hash": "54e8bc65438858e1bd24c72de2617df8b3071f7f81a512fc04015b08fe41748e",
+      "path": "artifacts/maps/procedural/test/test_rooms_00015.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "cfe46cba64af4a434f118b3587dcb6a9b05f26a59b67e1af826464d22c18f795",
+      "scenario_hash": "1310a455f82c9c417903e524706481e21bf9caa025a7f0aa784d94dd383e0b81",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "bucket": 768,
+      "canonical_hash": "1039944ef937598b8439dd3fdd65080c7a79d2757e5d7afec49c96fb1cafdc7a",
+      "family": "rooms",
+      "occupancy_hash": "1039944ef937598b8439dd3fdd65080c7a79d2757e5d7afec49c96fb1cafdc7a",
+      "path": "artifacts/maps/procedural/test/test_rooms_00030.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "1055939f9c95c1c72dee19fe7477706774dda1a32cc7947df619f88bc5c52b53",
+      "scenario_hash": "a6acc27a5a44d2509f6a831ad77c693c5916a9daf6d8b8090131e27f3bc1554e",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "bucket": 768,
+      "canonical_hash": "00b3eb005d364539505674c077030620c694ebcc40b51af3f255557f77ca18a6",
+      "family": "rooms",
+      "occupancy_hash": "ef933d5b01f3d1c0115ffa542047ad4cbc70426880b05e984be864ad80ed5002",
+      "path": "artifacts/maps/procedural/test/test_rooms_00051.png",
+      "phase4_engineering_exposure": false,
+      "png_sha256": "ba7940ab30cbabc5cb62fddbe2a0b2f7df34718150dc42d1a856c3eb5837cf49",
+      "scenario_hash": "e60549feed551d21ceea25b0a732ed6b90fe2c2c26ce8b39cd29d74eaaef4c74",
+      "source": "procedural",
+      "split": "test",
+      "valid_shape": [
+        768,
+        768
+      ]
+    }
+  ],
+  "preflight": {
+    "burst_mixed_reference_ids": [
+      "98b6a8a947729aaccee0eae92f6e60c9200c7d670b09f764656bd88768bc670f",
+      "a579f1c7a01b7b98c9c54265378971b941fe74f9cc8e5314da3802922b005dad",
+      "47461565afe308d1d08239b21acdc9046662d124057eceae910176bb59b7d5fb",
+      "9675a0400eaea7978602c4eed044fd527755e49a8f7abca6c355e22e6f955793",
+      "13c718996bae05cb7ccdeff981511c4e70f6daaa7f3e32206a0e64bf9d03e9e9"
+    ],
+    "combinations_for_cost_measurement": 20,
+    "execution_authorized": false,
+    "missing_combinations": [
+      {
+        "link_condition": "normal",
+        "maps": 5,
+        "method_id": "nf_off"
+      },
+      {
+        "link_condition": "dropout_0.3",
+        "maps": 5,
+        "method_id": "nf_off"
+      },
+      {
+        "link_condition": "burst_128_191",
+        "maps": 5,
+        "method_id": "nf_off"
+      },
+      {
+        "link_condition": "dropout_0.3",
+        "maps": 5,
+        "method_id": "nf_mixed"
+      }
+    ],
+    "normal_mixed_reference_ids": [
+      "44e90cd603ee7c5f6d7d64f56ed265bfd6ea69b2f99e3f7546862a44cb52a423",
+      "e797eda433a9b37e3c9a0c4d08b1d68a31079d167cb9f5e0e1b2e383f12857ae",
+      "1a5788f618f6c9797df4aa77af6a43bffc5500c61f5c4314dc2fe90f5e4775e3",
+      "ee57076c74e972c6ca41b354cd30fc90049aa0e2444c3cd5a943433e94ccddfe",
+      "39600b6ea099f5132d9f3b35a8e77a21f84c1c658cfa4d5b03251766b9bd8a1a"
+    ],
+    "planning_cost_hours_including_reserve": [
+      30,
+      42
+    ],
+    "reference_combinations": 10,
+    "reserved_fraction": 0.2,
+    "runtime_task_manifest_built": false,
+    "validation_combinations": 30,
+    "wall_clock_planning_cap_hours": 48
+  },
+  "protocol_version": "paper-core-v2",
+  "source_sha256": {
+    "artifacts/maps/ir2_manifest_enriched.jsonl": "c60e0fbe288e0c206f8dcad348b3c8f77e73534f33a0faa0eb072b4e8e7761d8",
+    "artifacts/maps/procedural/test/manifest.jsonl": "d97bf5f0cf30029008b52c5e515e7e17708967d41da46e75fe032af20148039f",
+    "configs/benchmark_capacity1024.json": "eacd6503082a8561c91f88ab8525951f35d3bd17c07654c70dad8300266ffc65",
+    "research/evidence/burst8k-probe-20261119/nf_mixed.jsonl": "0b3bff397147f1e7b6eccd55781f31f7e874500e4137d636748fcebc8f9f618b",
+    "research/evidence/burst8k-probe-20261119/normal-references.json": "b0fa68afb0b26d2f1a329bc2fe3abfd207d47b84aaf68723ac9a8b9411a3f16f",
+    "research/evidence/burst8k-probe-20261119/probe-audit.json": "a0d655d18399a1a701b309dfbd9fdc8bed2151b1cf74b40e05033659c4e6dd77",
+    "research/evidence/phase4-episodes-20261114.csv": "9e35593f4a6c5b05acc79aa47dab27e1d813992ae39358b2067e867f72e81f38"
+  },
+  "status": "design_frozen_execution_pending"
+}

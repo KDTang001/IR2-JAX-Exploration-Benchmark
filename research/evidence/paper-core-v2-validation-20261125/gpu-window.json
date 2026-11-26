@@ -1,0 +1,8 @@
+{
+  "started_epoch": 1795621282.9513252,
+  "deadline_epoch": 1795628482.9513252,
+  "started_utc": "2026-11-25T15:41:22.951331+00:00",
+  "authorized_seconds": 7200,
+  "includes_compilation_and_waiting": true,
+  "authorization": "User requested continuing the appropriate evaluations, bounded to 20 missing validation episodes. Local safety cap two hours inclusive of idle wait and compilation. No full pilot, formal test, or training."
+}

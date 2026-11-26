@@ -1,0 +1,20 @@
+{
+  "analysis_sha256": "b4a10c6ca962a5eb311c3e4fd90e68f241ed44cdd643082d7deff4dec020590b",
+  "empty_results_outcome": "576 pending",
+  "formal_evaluations_started": false,
+  "manifest": "e49d68710068e1847fa3df46fc4867014287a8d0ef3bb73e9daedcb52c348fd6",
+  "maps": 48,
+  "package_code_hash": "402942e2eefc04ad33aa65fe8d8e83e68b2411e05e932264548f8cff3d0a7fbd",
+  "package_source_files": 111,
+  "runtime": {
+    "flax": "0.10.2",
+    "jax": "0.4.35",
+    "jaxlib": "0.4.34",
+    "numpy": "2.0.2"
+  },
+  "scenes_per_fault": 96,
+  "shards": 24,
+  "static_verification": "PASS",
+  "tasks": 576,
+  "tasks_per_shard": 24
+}

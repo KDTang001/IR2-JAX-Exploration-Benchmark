@@ -29,3 +29,7 @@ research/evidence/burst-exposure-preflight-20261118/** -text -whitespace
 research/evidence/burst8k-probe-20261119/** -text -whitespace
 research/protocols/phase6-20261119/*.py.txt -text
 research/evidence/release-record-v1/** -text -whitespace
+research/evidence/paper-core-v2-design-lock.json -text
+research/evidence/paper-core-v2-validation-20261125/** -text -whitespace
+research/evidence/paper-core-v2-freeze-20261126/** -text -whitespace
+research/protocols/phase7-20261126/*.py text eol=lf

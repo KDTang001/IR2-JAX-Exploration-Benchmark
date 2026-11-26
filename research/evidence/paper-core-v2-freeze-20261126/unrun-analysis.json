@@ -1,0 +1,127 @@
+{
+  "auc_contrasts": {
+    "burst_minus_normal_benefit": {
+      "confidence": 0.975,
+      "estimate": null,
+      "interval": null,
+      "missing_auc_bounds": [
+        -2.0,
+        2.0
+      ],
+      "paired_maps": 0,
+      "planned_maps": 48,
+      "strata": [
+        {
+          "estimate": null,
+          "name": "ir2:corridor",
+          "paired_maps": 0,
+          "planned_maps": 12
+        },
+        {
+          "estimate": null,
+          "name": "procedural:corridor",
+          "paired_maps": 0,
+          "planned_maps": 12
+        },
+        {
+          "estimate": null,
+          "name": "procedural:hybrid",
+          "paired_maps": 0,
+          "planned_maps": 12
+        },
+        {
+          "estimate": null,
+          "name": "procedural:rooms",
+          "paired_maps": 0,
+          "planned_maps": 12
+        }
+      ]
+    },
+    "dropout_minus_normal_benefit": {
+      "confidence": 0.975,
+      "estimate": null,
+      "interval": null,
+      "missing_auc_bounds": [
+        -2.0,
+        2.0
+      ],
+      "paired_maps": 0,
+      "planned_maps": 48,
+      "strata": [
+        {
+          "estimate": null,
+          "name": "ir2:corridor",
+          "paired_maps": 0,
+          "planned_maps": 12
+        },
+        {
+          "estimate": null,
+          "name": "procedural:corridor",
+          "paired_maps": 0,
+          "planned_maps": 12
+        },
+        {
+          "estimate": null,
+          "name": "procedural:hybrid",
+          "paired_maps": 0,
+          "planned_maps": 12
+        },
+        {
+          "estimate": null,
+          "name": "procedural:rooms",
+          "paired_maps": 0,
+          "planned_maps": 12
+        }
+      ]
+    },
+    "normal_mixed_minus_off": {
+      "confidence": 0.95,
+      "estimate": null,
+      "interval": null,
+      "missing_auc_bounds": [
+        -1.0,
+        1.0
+      ],
+      "paired_maps": 0,
+      "planned_maps": 48,
+      "strata": [
+        {
+          "estimate": null,
+          "name": "ir2:corridor",
+          "paired_maps": 0,
+          "planned_maps": 12
+        },
+        {
+          "estimate": null,
+          "name": "procedural:corridor",
+          "paired_maps": 0,
+          "planned_maps": 12
+        },
+        {
+          "estimate": null,
+          "name": "procedural:hybrid",
+          "paired_maps": 0,
+          "planned_maps": 12
+        },
+        {
+          "estimate": null,
+          "name": "procedural:rooms",
+          "paired_maps": 0,
+          "planned_maps": 12
+        }
+      ]
+    }
+  },
+  "bootstrap_repetitions": 10000,
+  "eligible_for_formal_reporting": false,
+  "map_sampling_seed": 20261119,
+  "outcome_counts": {
+    "0:nf_mixed:pending": 96,
+    "0:nf_off:pending": 96,
+    "1:nf_mixed:pending": 96,
+    "1:nf_off:pending": 96,
+    "2:nf_mixed:pending": 96,
+    "2:nf_off:pending": 96
+  },
+  "tasks_sha256": "e49d68710068e1847fa3df46fc4867014287a8d0ef3bb73e9daedcb52c348fd6"
+}
